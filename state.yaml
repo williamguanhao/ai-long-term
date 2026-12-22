@@ -1,0 +1,79 @@
+# AI_longterm state — machine-readable cache; evidence wins.
+version: 1
+updated: 2026-12-20
+
+focus:
+  primary_track: agent-harness
+  primary_lp: LP-2026-12-13-eval-v0.2
+  secondary_track: null
+  wip_limit: 1
+
+sync:
+  canonical: local
+  remote: null
+  brief: BRIEF.md
+  entrypoints: [zcode, chatgpt, hermes]
+
+tracks:
+  agent-harness:
+    status: active
+    stage: mature_runtime_thin_eval
+    last_verified: 2026-12-13
+    evidence:
+      - "~/Desktop/coding-projects/my_mini_multi_agent/mini_agent/eval/runner.py"
+      - "~/Desktop/coding-projects/my_mini_multi_agent/LEARNING_PATH.md"
+      - "~/Desktop/coding-projects/my_mini_multi_agent/docs/ROADMAP.md"
+    next_candidates:
+      - eval_v0.2
+      - failure_regression_set
+      - docs_truth_reconciliation
+      - delegation_budget_stall
+      - workflow_first_policy_audit
+      - rsi_eval_gate_audit
+      - delegation_boundary_audit
+
+  finance-quant:
+    status: maintenance
+    stage: audit_approved_p0_pending
+    last_verified: 2026-12-13
+    evidence:
+      - "~/Desktop/coding-projects/learns-to-quant/AUDIT_PLAN.md"
+      - "~/Desktop/coding-projects/mini_fin_V0.1/README.md"
+    next_candidates:
+      - audit_p0_1_cs01_dv01
+      - audit_p0_3_implied_vol
+      - audit_p0_7_lookahead
+      - mini_fin_controls_alignment
+      - workflow_first_finance_layering
+      - rsi_three_criteria_finance
+
+  jarvis-hardware:
+    status: maintenance
+    stage: mvp_accepted_backend_eval_strong_firmware_pending
+    last_verified: 2026-12-13
+    evidence:
+      - "~/Desktop/ESP32/MINI_JARVIS_FUSION_PLAN.md"
+      - "~/Desktop/ESP32/esp32_backend_v2/eval/reports/"
+      - "~/Desktop/ESP32/capstone_mini_jarvis/capstone_mini_jarvis.ino"
+    next_candidates:
+      - f0_firmware_hardening
+      - device_e2e_eval
+      - f3_streaming_playback
+      - f4_confirm_before_action
+
+knowledge:
+  notes: 18
+  mocs: 3
+  reserved: []
+  retired: [K-0006]
+  last_indexed: 2026-12-20
+
+sources:
+  count: 6
+
+inbox:
+  raw: 0
+
+review:
+  last: null
+  due: 2026-12-20
